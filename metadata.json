@@ -1,0 +1,6 @@
+{
+  "name": "Afro Waves",
+  "description": "AFRO WAVES - Premium Sudanese Streetwear, Beanies, Durags & Face Masks catalog and interactive shopping app.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

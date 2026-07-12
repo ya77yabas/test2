@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Russo+One&family=Space+Grotesk:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-heading: 'Space Grotesk', ui-sans-serif, system-ui, sans-serif;
+    --font-display: 'Russo One', sans-serif;
+    --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  }
+
+  body {
+    background-color: #030303;
+    color: #f7fafc;
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+  }
+
+  /* Custom glassmorphism variables with Immersive UI qualities */
+  .glass-dark {
+    background: rgba(3, 3, 3, 0.75);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+  }
+
+  /* Custom scrollbar styling */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #09090b;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #27272a;
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #3f3f46;
+  }
+}
+
+/* Fine-grain custom keyframe animations */
+@keyframes continuous-scroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes float-gentle {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-8px) rotate(1deg);
+  }
+}
+
+@keyframes wave-pulse {
+  0%, 100% {
+    stroke-dashoffset: 0;
+    opacity: 0.15;
+  }
+  50% {
+    stroke-dashoffset: 200;
+    opacity: 0.35;
+  }
+}
+
+.animate-ticker {
+  animation: continuous-scroll 18s linear infinite;
+}
+
+.animate-ticker-fast {
+  animation: continuous-scroll 12s linear infinite;
+}
+
+.animate-float-slow {
+  animation: float-gentle 12s ease-in-out infinite;
+}
+
+.animate-wave-glow {
+  stroke-dasharray: 400;
+  animation: wave-pulse 16s linear infinite;
+}
